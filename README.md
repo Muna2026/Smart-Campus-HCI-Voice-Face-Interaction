@@ -9,7 +9,7 @@ The application combines conventional touch interaction with natural interaction
 GitHub repository:
 
 ```text
-https://github.com/Muna2026/Smart-Campus-App-_The-Final-Mobile-conputing-project_FCDS.git
+https://github.com/Muna2026/Smart-Campus-HCI-Voice-Face-Interaction
 ```
 
 ## Main features
@@ -116,8 +116,7 @@ lib/
 Using Git:
 
 ```bash
-git clone https://github.com/Muna2026/Smart-Campus-App-_The-Final-Mobile-conputing-project_FCDS.git
-cd Smart-Campus-App-_The-Final-Mobile-conputing-project_FCDS
+https://github.com/Muna2026/Smart-Campus-HCI-Voice-Face-Interaction
 ```
 
 Alternatively, download the repository as a ZIP file from GitHub and extract it.
@@ -252,15 +251,11 @@ The current implementation detects the presence of a face. It does not compare t
 
 To create a debug APK:
 
-```bash
+[```bash
 flutter build apk --debug
-```
+```]
+(https://drive.google.com/drive/folders/1fVq3Cg1Ye0us9KD7S3q7wIS3dUSBajOv?usp=sharing)
 
-The generated file is normally located at:
-
-```text
-build/app/outputs/flutter-apk/app-debug.apk
-```
 
 Copy the APK to an Android phone, allow installation from the selected source if requested, and install it.
 
@@ -315,23 +310,22 @@ Recommended documentation folders:
 ```text
 docs/
 ├── screenshots/
-├── demo/
+├── Video demo/
 ├── Smart_Campus_HCI_Final_Report_Template.docx
 └── Smart_Campus_HCI_User_Evaluation_Forms.docx
 ```
 
-For a large demonstration video, upload the video to a suitable storage service and add the link to this README instead of committing a very large binary file.
 
 Demo video link:
 
 ```text
-[Add the video link here]
+https://drive.google.com/drive/folders/1f9LRMJd0-stWWWJ50nQsZmtJ-rLFsk4j?usp=sharing
 ```
 
 Report link:
 
 ```text
-[Add the final report link here]
+https://drive.google.com/drive/folders/19YUje3adL6cUSS0YRZ2TVjm1T2sWR1yC?usp=sharing
 ```
 
 ## Privacy and data handling
@@ -351,4 +345,4 @@ Before adding face recognition, obtain informed consent, explain the purpose of 
 
 ## License
 
-This project was developed for an academic HCI and mobile-computing project. Add the license required by the course or institution before public distribution.
+This project was developed for an academic HCI  project. 
