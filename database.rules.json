@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "announcements": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "$announcementId": {
+        ".validate": "newData.hasChildren(['title', 'body', 'timestamp']) && newData.child('title').isString() && newData.child('body').isString() && newData.child('timestamp').isNumber()"
+      }
+    }
+  }
+}
